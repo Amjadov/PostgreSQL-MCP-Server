@@ -1,0 +1,16 @@
+{
+  "cline.mcpServers": {
+    "postgresql": {
+      "command": "node",
+      "args": ["C:\\development\\postgresql-mcp-server\\dist\\index.js"],
+      "cwd": "C:\\development\\postgresql-mcp-server",
+      "env": {
+        "PGUSER": "postgres",
+        "PGPASSWORD": "your_password_here",
+        "PGHOST": "localhost",
+        "PGPORT": "5432",
+        "PGDATABASE": "your_database_name"
+      }
+    }
+  }
+}
